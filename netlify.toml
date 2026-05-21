@@ -1,4 +1,8 @@
-# netlify.toml - Configuration for SPA client-side routing redirects on Netlify
+# netlify.toml - Configuration for SPA client-side routing and automatic builds on Netlify
+
+[build]
+  command = "npm run build"
+  publish = "dist"
 
 [[redirects]]
   from = "/*"
