@@ -1,0 +1,6 @@
+{
+  "name": "AppointmentMaker",
+  "description": "Student Representative Council (SRC) President Appointment Management Dashboard for Malaysian public universities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

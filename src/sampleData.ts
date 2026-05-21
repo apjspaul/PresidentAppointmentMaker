@@ -1,0 +1,155 @@
+import { Appointment } from './types';
+
+export const INITIAL_APPOINTMENTS: Appointment[] = [
+  // 3 approved appointments for today (22 May 2026)
+  {
+    id: 'apt-today-1',
+    studentName: 'Ahmad Faiz Bin Razak',
+    matricNo: 'BI23110353',
+    faculty: 'Faculty of Computing and Informatics (FKI)',
+    email: 'faiz.razak@ums.edu.my',
+    phone: '0123456789',
+    type: 'meeting',
+    purpose: 'Proposal review for the upcoming National Programming Hackathon. Need president sponsorship signature.',
+    preferredDate: '2026-05-22',
+    preferredTime: '09:00 AM',
+    location: 'SRC Office, Block B, Student Centre',
+    status: 'approved',
+    presidentNote: 'Faiz is the main organizer. I should sign this right away if their budget estimate is solid.',
+    createdAt: 1747804800000 // May 20
+  },
+  {
+    id: 'apt-today-2',
+    studentName: 'Leong Siew Min',
+    matricNo: 'BA22110421',
+    faculty: 'Faculty of Business, Economics and Accountancy (FPEP)',
+    email: 'siewmin.leong@ums.edu.my',
+    phone: '0176543210',
+    type: 'interview',
+    purpose: 'SRC newsletter interview on student welfare concerns regarding hostel food prices.',
+    preferredDate: '2026-05-22',
+    preferredTime: '11:00 AM',
+    location: 'Conference Room, SRC Suite',
+    status: 'approved',
+    presidentNote: 'Review recent price statistics in campus cafeterias prior to this interview.',
+    createdAt: 1747805400000
+  },
+  {
+    id: 'apt-today-3',
+    studentName: 'Amirul Hakimi Bin Rosli',
+    matricNo: 'BK24110190',
+    faculty: 'Faculty of Engineering (FKJ)',
+    email: 'amirul.hakimi@ums.edu.my',
+    phone: '0198884433',
+    type: 'invite',
+    purpose: 'Request for SRC President to officiate the Engineering Society Annual Exhibition (ESAE 2026).',
+    preferredDate: '2026-05-22',
+    preferredTime: '02:30 PM',
+    location: 'Main Foyer, Faculty of Engineering',
+    status: 'approved',
+    presidentNote: 'Prepare a 5-minute officiating speech focused on digital innovation.',
+    createdAt: 1747806000000
+  },
+
+  // 3 pending requests
+  {
+    id: 'apt-pending-1',
+    studentName: 'Siti Aminah Binti Yahya',
+    matricNo: 'BI23110512',
+    faculty: 'Faculty of Computing and Informatics (FKI)',
+    email: 'siti.aminah@ums.edu.my',
+    phone: '0112233445',
+    type: 'meeting',
+    purpose: 'Providing student feedback reports regarding poor campus Wi-Fi connectivity in residential colleges.',
+    preferredDate: '2026-05-25',
+    preferredTime: '10:00 AM',
+    location: 'SRC Lounge',
+    status: 'pending',
+    presidentNote: '',
+    createdAt: 1747814400000
+  },
+  {
+    id: 'apt-pending-2',
+    studentName: 'Chong Wei Sheng',
+    matricNo: 'BK22110300',
+    faculty: 'Faculty of Engineering (FKJ)',
+    email: 'chong.ws@ums.edu.my',
+    phone: '0139988776',
+    type: 'interview',
+    purpose: 'Interview for a thesis project addressing student leadership and representation in Malaysian public universities.',
+    preferredDate: '2026-05-26',
+    preferredTime: '02:00 PM',
+    location: 'SRC Meeting Room',
+    status: 'pending',
+    presidentNote: '',
+    createdAt: 1747814500000
+  },
+  {
+    id: 'apt-pending-3',
+    studentName: 'Arun Kumar A/L Muthamil',
+    matricNo: 'BM24110800',
+    faculty: 'Faculty of Medicine and Health Sciences (FPSK)',
+    email: 'arunkumar@ums.edu.my',
+    phone: '0153322119',
+    type: 'invite',
+    purpose: 'Invitation to deliver closing remarks at the campus Blood Donation & Mental Health Campaign launching day.',
+    preferredDate: '2026-05-27',
+    preferredTime: '04:00 PM',
+    location: 'Great Hall, Residential College 5',
+    status: 'pending',
+    presidentNote: '',
+    createdAt: 1747814600000
+  },
+
+  // 2 upcoming appointments this week (besides today)
+  {
+    id: 'apt-week-1',
+    studentName: 'Muthu Alagapan',
+    matricNo: 'BS23110290',
+    faculty: 'Faculty of Science and Technology (FST)',
+    email: 'muthu.alag@ums.edu.my',
+    phone: '0167766554',
+    type: 'meeting',
+    purpose: 'Urgent discussion on additional sports funding and equipment procurement for the upcoming Varsity Sports Games.',
+    preferredDate: '2026-05-24',
+    preferredTime: '10:00 AM',
+    location: 'SRC Sports Bureau Room',
+    status: 'approved',
+    presidentNote: 'Ask sports bureau head to sit in this meeting.',
+    createdAt: 1747801200000
+  },
+  {
+    id: 'apt-week-2',
+    studentName: 'Nur Sarah Binti Jasni',
+    matricNo: 'BH22110550',
+    faculty: 'Faculty of Social Sciences and Humanities (FSSK)',
+    email: 'sarah.jasni@ums.edu.my',
+    phone: '0142233112',
+    type: 'invite',
+    purpose: 'Request for keynote speech at the SRC Leadership Integration & Team Building Seminar.',
+    preferredDate: '2026-05-25',
+    preferredTime: '03:00 PM',
+    location: 'Auditorium PITAS',
+    status: 'approved',
+    presidentNote: 'Develop a short slideshow presentation on adaptive leadership.',
+    createdAt: 1747802400000
+  },
+
+  // 1 completed appointment
+  {
+    id: 'apt-completed-1',
+    studentName: 'Tan Kah Seng',
+    matricNo: 'BF21110110',
+    faculty: 'Faculty of Tropical Forestry (FPT)',
+    email: 'kahseng@ums.edu.my',
+    phone: '0185544332',
+    type: 'interview',
+    purpose: 'Screening interview for the SRC Emergency Welfare Subsidy fund allocation program.',
+    preferredDate: '2026-05-20',
+    preferredTime: '10:30 AM',
+    location: 'SRC Welfare Office',
+    status: 'completed',
+    presidentNote: 'Approved RM500 pocket money crisis subsidy. Disbursed by treasurer on same day.',
+    createdAt: 1747714800000
+  }
+];

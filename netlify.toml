@@ -1,0 +1,6 @@
+# netlify.toml - Configuration for SPA client-side routing redirects on Netlify
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
